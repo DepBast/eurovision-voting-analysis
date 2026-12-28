@@ -1,0 +1,10 @@
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.venv/
+__pycache__/
+*.pyc
+outputs/
+data/raw/duels.csv

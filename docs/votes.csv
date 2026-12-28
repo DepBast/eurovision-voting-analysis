@@ -1,0 +1,1617 @@
+from_country,to_country,points
+Malta,Italy,136
+Greece,Cyprus,132
+Albania,Italy,127
+Denmark,Sweden,122
+Iceland,Sweden,108
+Finland,Sweden,107
+Norway,Sweden,105
+San Marino,Italy,104
+Slovenia,Italy,99
+Croatia,Italy,96
+Cyprus,Greece,94
+Estonia,Sweden,93
+Spain,Italy,93
+Croatia,Serbia,92
+Switzerland,Italy,92
+Montenegro,Serbia,90
+Moldova,Ukraine,89
+Romania,Moldova,88
+Cyprus,Italy,87
+Poland,Ukraine,86
+Azerbaijan,Ukraine,82
+Israel,Ukraine,81
+France,Israel,80
+Italy,Ukraine,80
+Latvia,Lithuania,80
+Austria,Italy,79
+Malta,Sweden,78
+Lithuania,Ukraine,78
+Belgium,Italy,77
+Denmark,Norway,77
+France,Italy,77
+Latvia,Sweden,76
+Australia,Sweden,76
+Georgia,Ukraine,75
+Slovenia,Serbia,75
+Belgium,Netherlands,74
+Latvia,Ukraine,73
+Serbia,Italy,73
+Netherlands,Sweden,73
+Sweden,Norway,73
+Lithuania,Sweden,72
+Switzerland,Portugal,71
+Germany,Italy,68
+Armenia,France,67
+Portugal,Spain,66
+Azerbaijan,Russia,66
+Lithuania,Italy,66
+Estonia,Finland,66
+Germany,Sweden,66
+Armenia,Sweden,66
+United Kingdom,Lithuania,65
+France,Portugal,65
+Greece,Italy,64
+Belgium,France,64
+Sweden,Australia,64
+United Kingdom,Sweden,63
+Spain,France,63
+Iceland,Australia,63
+Armenia,Cyprus,63
+Azerbaijan,Israel,63
+Israel,Sweden,62
+Belgium,Sweden,62
+United Kingdom,Australia,61
+Spain,Sweden,61
+Austria,Sweden,61
+Romania,Italy,60
+Italy,Moldova,59
+Ireland,Sweden,59
+Ireland,Lithuania,59
+Israel,France,59
+Estonia,Lithuania,59
+United Kingdom,Bulgaria,59
+Latvia,Estonia,59
+Moldova,Russia,58
+Israel,Italy,58
+Netherlands,Belgium,58
+Poland,Sweden,58
+Czech Republic,Ukraine,57
+Finland,Italy,57
+Georgia,Azerbaijan,57
+Finland,Australia,57
+Montenegro,Italy,57
+Azerbaijan,Italy,57
+Georgia,Armenia,57
+Cyprus,Sweden,56
+Norway,Italy,56
+North Macedonia,Serbia,56
+Poland,Australia,56
+Czech Republic,Sweden,56
+Georgia,Italy,56
+Switzerland,Serbia,56
+Moldova,Sweden,55
+San Marino,Ukraine,54
+Georgia,Sweden,54
+Cyprus,Bulgaria,53
+France,Ukraine,53
+Norway,Lithuania,53
+Lithuania,Portugal,52
+Russia,Azerbaijan,52
+Sweden,Finland,52
+Switzerland,Sweden,52
+Ukraine,Lithuania,51
+Germany,Ukraine,51
+Macedonia,Bulgaria,51
+Germany,Australia,51
+Portugal,Ukraine,51
+Cyprus,Russia,51
+France,Armenia,51
+Albania,Bulgaria,51
+Estonia,Ukraine,51
+Albania,France,50
+San Marino,Greece,50
+Portugal,Italy,50
+Iceland,Norway,49
+Denmark,Netherlands,49
+Australia,Belgium,48
+Portugal,Moldova,48
+Cyprus,France,47
+Moldova,Australia,47
+Albania,Cyprus,47
+Georgia,Lithuania,47
+Moldova,Azerbaijan,47
+Slovenia,Sweden,47
+North Macedonia,Italy,46
+Denmark,Australia,46
+Latvia,Russia,46
+Albania,Sweden,46
+United Kingdom,Poland,46
+Albania,Switzerland,45
+Ireland,Belgium,45
+Germany,Norway,45
+Sweden,Italy,45
+Malta,Bulgaria,45
+Austria,Netherlands,45
+Ukraine,France,45
+Serbia,Sweden,45
+Estonia,Australia,45
+Spain,Bulgaria,45
+Netherlands,Portugal,45
+Romania,Sweden,44
+Serbia,Hungary,44
+Russia,Cyprus,44
+Belgium,Ukraine,44
+Cyprus,Ukraine,44
+Slovenia,Ukraine,44
+Netherlands,Switzerland,44
+Australia,Ukraine,44
+Austria,Switzerland,44
+Malta,Cyprus,44
+Spain,Portugal,44
+Spain,Australia,43
+Ireland,United Kingdom,43
+Greece,Moldova,43
+Greece,Russia,43
+Germany,Netherlands,43
+Moldova,Bulgaria,43
+Malta,United Kingdom,42
+Italy,Albania,42
+Iceland,Finland,42
+Ireland,Bulgaria,42
+Azerbaijan,Sweden,42
+Serbia,Finland,42
+France,Sweden,42
+Armenia,Israel,42
+Switzerland,Germany,41
+Estonia,Norway,41
+Cyprus,Israel,41
+Spain,Israel,41
+Iceland,Portugal,41
+Italy,Norway,41
+Moldova,Italy,40
+Iceland,Italy,40
+Ireland,Ukraine,40
+Sweden,France,40
+Azerbaijan,Moldova,40
+Austria,Serbia,40
+Poland,Israel,40
+Denmark,Ukraine,40
+Estonia,Italy,40
+Romania,Netherlands,40
+San Marino,Russia,40
+Croatia,Israel,40
+Australia,France,39
+Israel,Russia,39
+Iceland,Netherlands,39
+Ukraine,Sweden,39
+Bulgaria,Greece,39
+Israel,Norway,39
+Russia,Moldova,39
+Croatia,Sweden,39
+Norway,Netherlands,39
+Norway,Bulgaria,39
+Finland,Norway,39
+Moldova,Israel,39
+Lithuania,France,39
+Greece,Albania,39
+Italy,Israel,38
+Switzerland,Netherlands,38
+Romania,Ukraine,38
+San Marino,Moldova,38
+Ukraine,Poland,38
+Poland,Portugal,38
+Serbia,Slovenia,38
+Netherlands,Norway,38
+Belgium,Austria,38
+France,Moldova,38
+France,Netherlands,38
+Australia,Iceland,38
+Montenegro,Russia,38
+Israel,Australia,38
+San Marino,Cyprus,37
+Ukraine,Israel,37
+Bulgaria,Moldova,37
+Armenia,Italy,37
+Portugal,France,37
+Georgia,Cyprus,37
+Belarus,Norway,37
+Greece,France,37
+Macedonia,Serbia,37
+Azerbaijan,Bulgaria,37
+Austria,Portugal,37
+Cyprus,Australia,37
+Finland,Bulgaria,37
+Belarus,Russia,37
+Poland,Italy,37
+Czech Republic,Portugal,37
+Switzerland,Albania,36
+Finland,Estonia,36
+Australia,United Kingdom,36
+Ireland,Norway,36
+Albania,Greece,36
+Australia,Spain,36
+Netherlands,Italy,36
+Denmark,Switzerland,36
+Netherlands,France,36
+Norway,Australia,36
+Estonia,Russia,36
+Serbia,Bulgaria,36
+Serbia,Israel,36
+Croatia,France,36
+Croatia,Ukraine,36
+United Kingdom,Ukraine,35
+Iceland,Ukraine,35
+San Marino,Israel,35
+Lithuania,Belgium,35
+Denmark,Finland,35
+Spain,Ukraine,35
+Georgia,Israel,35
+Sweden,Switzerland,35
+Sweden,Ukraine,35
+Georgia,Portugal,35
+Montenegro,Albania,35
+Malta,Israel,35
+Portugal,Netherlands,35
+Hungary,Denmark,35
+Netherlands,Austria,35
+Finland,Switzerland,35
+Belgium,Australia,35
+Belgium,Bulgaria,35
+Ireland,Poland,35
+Finland,France,35
+Croatia,Slovenia,34
+Ukraine,Moldova,34
+Lithuania,Estonia,34
+San Marino,Sweden,34
+Bulgaria,France,34
+Albania,Australia,34
+Iceland,France,34
+Netherlands,Israel,34
+Finland,Ukraine,34
+Moldova,Romania,34
+Israel,Belgium,34
+Ukraine,Azerbaijan,34
+France,Austria,34
+Czech Republic,Moldova,34
+Malta,Norway,34
+Serbia,Ukraine,34
+Austria,Ukraine,34
+Bulgaria,Armenia,34
+Armenia,Ukraine,34
+Armenia,Portugal,34
+Portugal,Sweden,33
+Denmark,Austria,33
+Hungary,Netherlands,33
+Latvia,Norway,33
+Austria,Bulgaria,33
+Netherlands,Australia,33
+Greece,Azerbaijan,33
+Germany,Switzerland,33
+Malta,Australia,33
+Belgium,Israel,33
+Israel,Bulgaria,33
+Australia,Bulgaria,33
+Australia,Moldova,33
+United Kingdom,Israel,33
+Denmark,Belgium,33
+Australia,Israel,33
+Estonia,Portugal,33
+Poland,Iceland,33
+Ukraine,Portugal,32
+Iceland,Czech Republic,32
+Serbia,France,32
+Latvia,Italy,32
+Moldova,Estonia,32
+Finland,Iceland,32
+Greece,Bulgaria,32
+Norway,Portugal,32
+Bulgaria,Austria,32
+Estonia,Switzerland,32
+Norway,Ukraine,32
+Estonia,Bulgaria,32
+Slovenia,Belgium,32
+Slovenia,Croatia,32
+Serbia,Moldova,32
+Azerbaijan,Malta,32
+Croatia,Hungary,32
+United Kingdom,Norway,32
+Denmark,Germany,32
+Serbia,Portugal,32
+Armenia,Russia,31
+Ukraine,Italy,31
+Spain,Cyprus,31
+Ireland,Netherlands,31
+Armenia,Moldova,31
+Belgium,Finland,31
+Lithuania,Netherlands,31
+Italy,Sweden,31
+Bulgaria,Italy,31
+Cyprus,Spain,31
+Ireland,France,31
+Romania,Switzerland,31
+Montenegro,Ukraine,31
+Spain,Switzerland,31
+Lithuania,Norway,31
+Australia,Norway,30
+Belarus,Bulgaria,30
+Belarus,Ukraine,30
+Austria,Norway,30
+Bulgaria,Ukraine,30
+Iceland,Switzerland,30
+Latvia,Australia,30
+Albania,United Kingdom,30
+Israel,Finland,30
+Finland,Netherlands,30
+Netherlands,Ukraine,30
+Estonia,Netherlands,30
+North Macedonia,Albania,30
+Poland,Belgium,30
+Norway,Finland,30
+Australia,Malta,30
+United Kingdom,Portugal,30
+Greece,Australia,30
+Sweden,Netherlands,30
+Finland,Czech Republic,30
+Greece,Armenia,30
+Portugal,Belgium,30
+Romania,Portugal,30
+Latvia,Netherlands,29
+San Marino,United Kingdom,29
+Lithuania,Austria,29
+Iceland,Belgium,29
+Croatia,Czech Republic,29
+Switzerland,Austria,29
+Croatia,Portugal,29
+Switzerland,France,29
+Hungary,Australia,29
+Greece,Sweden,29
+Israel,Moldova,29
+Armenia,Spain,29
+Belgium,Spain,29
+Australia,Lithuania,29
+Norway,Switzerland,29
+Norway,Israel,29
+Denmark,Lithuania,29
+United Kingdom,Spain,29
+Czech Republic,Russia,29
+Moldova,Norway,29
+Slovenia,Czech Republic,29
+Romania,Australia,29
+Poland,Netherlands,29
+Denmark,Iceland,29
+Belgium,Poland,29
+Slovenia,Netherlands,28
+Croatia,Switzerland,28
+Israel,United Kingdom,28
+Italy,Denmark,28
+Belgium,Switzerland,28
+Iceland,Austria,28
+Italy,France,28
+Ukraine,United Kingdom,28
+Netherlands,Denmark,28
+Israel,Switzerland,28
+Malta,Russia,28
+Malta,Portugal,28
+France,Spain,28
+Austria,Germany,28
+Russia,Italy,28
+Latvia,Portugal,28
+Austria,Iceland,28
+United Kingdom,Iceland,28
+Czech Republic,Bulgaria,28
+Portugal,Australia,28
+Czech Republic,Azerbaijan,28
+France,Australia,28
+Bulgaria,Serbia,27
+Croatia,Bulgaria,27
+Switzerland,Norway,27
+Albania,Russia,27
+Serbia,Croatia,27
+Albania,Ukraine,27
+Bulgaria,Israel,27
+Switzerland,Australia,27
+Austria,Czech Republic,27
+Switzerland,Bulgaria,27
+Austria,France,27
+Lithuania,Israel,27
+Denmark,Bulgaria,27
+Slovenia,Bulgaria,27
+Malta,France,27
+Portugal,Bulgaria,27
+Portugal,Estonia,27
+Azerbaijan,Albania,27
+Azerbaijan,Greece,27
+Germany,Russia,27
+Poland,Norway,27
+Belgium,Portugal,27
+Norway,Denmark,27
+Serbia,Russia,27
+Slovenia,Switzerland,27
+Ireland,Portugal,27
+United Kingdom,Finland,27
+Cyprus,Armenia,26
+Serbia,Norway,26
+Finland,Israel,26
+Sweden,Cyprus,26
+Poland,Switzerland,26
+Greece,Portugal,26
+Hungary,Bulgaria,26
+Malta,Finland,26
+Netherlands,Finland,26
+France,Belgium,26
+Sweden,Israel,26
+Georgia,Bulgaria,26
+Ireland,Australia,26
+Azerbaijan,Hungary,26
+Germany,Austria,26
+Germany,France,26
+Norway,France,25
+Bulgaria,Russia,25
+Serbia,Estonia,25
+Ireland,Finland,25
+Russia,Ukraine,25
+United Kingdom,Moldova,25
+Lithuania,Australia,25
+United Kingdom,France,25
+Armenia,Norway,25
+Lithuania,Russia,25
+Greece,Israel,25
+Switzerland,Spain,25
+Netherlands,Iceland,25
+Azerbaijan,Portugal,25
+Ireland,Iceland,25
+Moldova,Portugal,25
+Sweden,Iceland,25
+Georgia,Netherlands,25
+Ireland,Israel,25
+Czech Republic,Netherlands,25
+Czech Republic,Italy,25
+Sweden,Azerbaijan,25
+Czech Republic,Iceland,25
+Czech Republic,Israel,25
+Romania,Bulgaria,25
+Germany,United Kingdom,25
+Azerbaijan,Spain,25
+Austria,Finland,25
+Bulgaria,Cyprus,25
+Norway,Poland,25
+Latvia,Finland,25
+Italy,Finland,25
+Sweden,Lithuania,25
+Australia,Italy,25
+Ireland,Switzerland,25
+Switzerland,Ukraine,25
+San Marino,Spain,24
+Croatia,Lithuania,24
+Estonia,France,24
+Russia,Armenia,24
+Finland,Austria,24
+Ukraine,Czech Republic,24
+Israel,Portugal,24
+Australia,Austria,24
+San Marino,Lithuania,24
+Estonia,Austria,24
+Bulgaria,Spain,24
+France,Bulgaria,24
+Sweden,Denmark,24
+Australia,Finland,24
+Ukraine,Australia,24
+Malta,Switzerland,24
+Azerbaijan,Norway,24
+Romania,Israel,24
+Ireland,Italy,24
+Latvia,Belgium,24
+Iceland,Poland,24
+Germany,Poland,24
+Greece,Ukraine,24
+Serbia,North Macedonia,24
+Belarus,Sweden,24
+Sweden,Bulgaria,24
+Netherlands,Germany,24
+Czechia,Ukraine,24
+Romania,Finland,24
+Ukraine,Belgium,23
+Denmark,Portugal,23
+Croatia,Moldova,23
+Croatia,Australia,23
+Russia,Israel,23
+Poland,Cyprus,23
+Switzerland,Belgium,23
+Hungary,Norway,23
+Armenia,Netherlands,23
+Australia,Denmark,23
+Belgium,Norway,23
+Slovenia,Portugal,23
+Italy,Russia,23
+Latvia,Moldova,23
+Italy,Netherlands,23
+Italy,Belgium,23
+Moldova,France,23
+Moldova,Cyprus,23
+Sweden,Malta,23
+Montenegro,Croatia,23
+Malta,Ukraine,23
+Spain,Armenia,23
+Germany,Lithuania,23
+Azerbaijan,Cyprus,23
+Czech Republic,United Kingdom,23
+Finland,Portugal,23
+Spain,Norway,23
+Portugal,Switzerland,23
+Croatia,Russia,23
+Albania,Armenia,23
+United Kingdom,Switzerland,23
+Armenia,Malta,23
+Slovenia,Greece,23
+Germany,Spain,23
+Croatia,Finland,23
+Lithuania,Switzerland,23
+Germany,Israel,23
+Belarus,Cyprus,23
+Croatia,Norway,22
+Israel,Austria,22
+Australia,Netherlands,22
+Australia,Portugal,22
+Spain,Azerbaijan,22
+Australia,Switzerland,22
+Latvia,Bulgaria,22
+Italy,Lithuania,22
+Moldova,Greece,22
+Ireland,Romania,22
+North Macedonia,Spain,22
+Serbia,Australia,22
+United Kingdom,Belgium,22
+Ukraine,Netherlands,22
+Poland,Bulgaria,22
+Norway,Iceland,22
+San Marino,Bulgaria,22
+Latvia,Iceland,22
+San Marino,France,22
+Ukraine,Finland,22
+Germany,Portugal,22
+Lithuania,Finland,22
+Slovenia,Australia,22
+Hungary,Czech Republic,22
+Sweden,Belgium,22
+Netherlands,Spain,22
+Moldova,Armenia,22
+Sweden,Portugal,22
+Moldova,Spain,22
+Australia,Cyprus,22
+Sweden,Estonia,22
+Macedonia,Ukraine,22
+Netherlands,Greece,22
+Spain,Netherlands,22
+Georgia,France,22
+Georgia,Belgium,22
+Estonia,Denmark,21
+North Macedonia,Switzerland,21
+Ukraine,Switzerland,21
+Israel,Czech Republic,21
+Israel,Estonia,21
+San Marino,Azerbaijan,21
+Hungary,Italy,21
+Croatia,Netherlands,21
+Lithuania,Iceland,21
+Slovenia,Austria,21
+Poland,Hungary,21
+Greece,Spain,21
+Sweden,Austria,21
+Macedonia,Croatia,21
+Portugal,Russia,21
+Romania,France,21
+Spain,Moldova,21
+Spain,Romania,21
+Belarus,Azerbaijan,21
+Belarus,Netherlands,21
+Malta,Spain,21
+Austria,United Kingdom,21
+Ireland,Germany,21
+Georgia,Estonia,21
+Iceland,United Kingdom,21
+Italy,Iceland,21
+Italy,Serbia,21
+Italy,Estonia,21
+Slovenia,Norway,21
+Belgium,Iceland,21
+Slovenia,Lithuania,20
+Spain,Belgium,20
+Azerbaijan,United Kingdom,20
+Spain,Czech Republic,20
+Norway,Moldova,20
+Ireland,Moldova,20
+Sweden,Russia,20
+Sweden,Poland,20
+Germany,Finland,20
+Malta,Netherlands,20
+Romania,Hungary,20
+France,United Kingdom,20
+Italy,Malta,20
+Italy,Australia,20
+Italy,Azerbaijan,20
+Albania,Israel,20
+San Marino,Norway,20
+San Marino,Belgium,20
+Latvia,Israel,20
+San Marino,Netherlands,20
+Hungary,Sweden,20
+Latvia,Switzerland,20
+Greece,Belgium,20
+Ukraine,Belarus,20
+Finland,United Kingdom,20
+Switzerland,Estonia,20
+Slovenia,Iceland,20
+Switzerland,Lithuania,20
+Denmark,Estonia,20
+Portugal,Azerbaijan,20
+France,Switzerland,20
+France,Poland,20
+France,Russia,20
+Montenegro,Hungary,20
+Georgia,Russia,20
+Portugal,Iceland,20
+Romania,Azerbaijan,20
+Czech Republic,Australia,20
+Norway,Greece,20
+Bosnia and Herzegovina,Serbia,20
+Bulgaria,Belgium,20
+Norway,Czech Republic,20
+Estonia,Belgium,20
+Austria,Israel,20
+Austria,Croatia,20
+Israel,Spain,20
+Cyprus,Malta,20
+Czech Republic,France,19
+Netherlands,Bulgaria,19
+Czech Republic,Estonia,19
+Serbia,Azerbaijan,19
+Estonia,Cyprus,19
+Romania,Spain,19
+San Marino,Portugal,19
+Romania,Cyprus,19
+Montenegro,Bulgaria,19
+Portugal,Norway,19
+Australia,Serbia,19
+Slovenia,Russia,19
+Ireland,Czech Republic,19
+Iceland,Denmark,19
+Cyprus,Azerbaijan,19
+Croatia,Spain,19
+United Kingdom,Estonia,19
+Hungary,Portugal,19
+Albania,Netherlands,19
+Albania,Spain,19
+Netherlands,Poland,19
+Bosnia and Herzegovina,Ukraine,19
+Denmark,United Kingdom,19
+Macedonia,Australia,19
+Belgium,Czech Republic,19
+Czech Republic,Switzerland,19
+Lithuania,Latvia,19
+Serbia,Spain,19
+United Kingdom,Cyprus,18
+Albania,Azerbaijan,18
+Albania,North Macedonia,18
+Austria,Australia,18
+Ireland,Spain,18
+Italy,Armenia,18
+Italy,Romania,18
+Moldova,Switzerland,18
+Ukraine,Iceland,18
+Italy,United Kingdom,18
+Azerbaijan,Australia,18
+Armenia,Georgia,18
+Armenia,Czech Republic,18
+Sweden,United Kingdom,18
+Poland,Finland,18
+Norway,Germany,18
+Norway,Belgium,18
+Iceland,Bulgaria,18
+San Marino,Australia,18
+Finland,Moldova,18
+Belgium,Cyprus,18
+Azerbaijan,Belarus,18
+Belarus,Australia,18
+Malta,Azerbaijan,18
+Sweden,Czech Republic,18
+Montenegro,Moldova,18
+Montenegro,Malta,18
+Lithuania,Bulgaria,18
+Greece,Malta,18
+Netherlands,Czech Republic,18
+Macedonia,Albania,18
+Macedonia,Cyprus,18
+Austria,Poland,18
+Slovenia,Finland,18
+Switzerland,Israel,18
+Portugal,Austria,18
+Austria,Belgium,18
+Russia,France,18
+Hungary,Azerbaijan,18
+Norway,Spain,18
+Estonia,United Kingdom,18
+Russia,Malta,18
+Armenia,Estonia,17
+Germany,Croatia,17
+Moldova,Czech Republic,17
+Ireland,Cyprus,17
+Italy,Bulgaria,17
+Azerbaijan,Switzerland,17
+Latvia,Austria,17
+Italy,Portugal,17
+Australia,Estonia,17
+Georgia,United Kingdom,17
+Spain,Malta,17
+Georgia,San Marino,17
+Finland,Denmark,17
+Montenegro,Sweden,17
+Montenegro,Portugal,17
+Malta,Albania,17
+Macedonia,Portugal,17
+Czech Republic,Slovenia,17
+Lithuania,Poland,17
+Germany,Moldova,17
+Netherlands,Moldova,17
+Hungary,Austria,17
+Germany,Belgium,17
+Portugal,Czech Republic,17
+Germany,Bulgaria,17
+Belarus,Malta,17
+Belarus,Portugal,17
+Finland,Russia,17
+Serbia,Austria,17
+Russia,Greece,17
+Bulgaria,Portugal,17
+Cyprus,Moldova,17
+Cyprus,Finland,17
+Denmark,Moldova,17
+Belgium,United Kingdom,17
+Norway,Cyprus,17
+Croatia,North Macedonia,17
+Netherlands,United Kingdom,17
+San Marino,Finland,17
+Latvia,United Kingdom,17
+Hungary,Russia,17
+United Kingdom,Azerbaijan,17
+Serbia,Iceland,17
+Serbia,Czech Republic,17
+Iceland,Russia,17
+Croatia,Iceland,17
+Israel,Netherlands,17
+Armenia,Switzerland,17
+Albania,Estonia,17
+Poland,Austria,16
+Netherlands,Russia,16
+Poland,Estonia,16
+Finland,Lithuania,16
+Netherlands,Malta,16
+Azerbaijan,Serbia,16
+Austria,Russia,16
+Sweden,Spain,16
+Sweden,Moldova,16
+Belarus,Moldova,16
+Hungary,Israel,16
+Spain,Russia,16
+Latvia,France,16
+Italy,Poland,16
+Azerbaijan,France,16
+Azerbaijan,Finland,16
+Montenegro,Spain,16
+Poland,United Kingdom,16
+Poland,Slovenia,16
+Czechia,Sweden,16
+Georgia,Greece,16
+Georgia,Moldova,16
+Serbia,Belgium,16
+Cyprus,Portugal,16
+Germany,Cyprus,16
+Norway,Austria,16
+Romania,Estonia,16
+Cyprus,Lithuania,16
+Estonia,Iceland,16
+Israel,Azerbaijan,16
+Austria,Malta,16
+Iceland,Germany,16
+Armenia,Greece,16
+Ukraine,Russia,16
+North Macedonia,Malta,16
+Ireland,Russia,16
+Slovenia,France,16
+Slovenia,Estonia,16
+France,Norway,16
+Montenegro,Azerbaijan,16
+Greece,Finland,16
+Czech Republic,Malta,16
+Slovenia,Moldova,16
+Greece,Romania,16
+Portugal,United Kingdom,16
+Spain,Finland,15
+Norway,United Kingdom,15
+Poland,France,15
+Czechia,Finland,15
+Iceland,Israel,15
+Albania,San Marino,15
+North Macedonia,Australia,15
+Russia,Norway,15
+Russia,Australia,15
+Estonia,Latvia,15
+Australia,Czech Republic,15
+Australia,Germany,15
+Germany,Ireland,15
+San Marino,Estonia,15
+Russia,Belarus,15
+Macedonia,Italy,15
+Finland,Belgium,15
+Norway,Malta,15
+United Kingdom,Austria,15
+Albania,Croatia,15
+Ukraine,Hungary,15
+Ukraine,Croatia,15
+Albania,Portugal,15
+Czech Republic,Hungary,15
+Lithuania,Azerbaijan,15
+Czech Republic,Poland,15
+Malta,Lithuania,15
+Serbia,Cyprus,15
+Lithuania,Moldova,15
+Bulgaria,Romania,15
+San Marino,Switzerland,15
+France,Greece,15
+Portugal,Finland,15
+Belarus,Lithuania,15
+Italy,Cyprus,15
+Spain,Iceland,15
+Greece,Norway,15
+Serbia,Netherlands,15
+Lithuania,Czech Republic,15
+France,Finland,15
+Belgium,Moldova,15
+Czech Republic,Norway,15
+Romania,Malta,14
+Georgia,Austria,14
+Albania,Finland,14
+Ireland,Malta,14
+North Macedonia,Netherlands,14
+Armenia,Finland,14
+Switzerland,North Macedonia,14
+Cyprus,United Kingdom,14
+Israel,Malta,14
+Ukraine,Estonia,14
+Armenia,Bulgaria,14
+United Kingdom,Netherlands,14
+Malta,Romania,14
+Hungary,Cyprus,14
+Finland,Serbia,14
+Finland,Slovenia,14
+Denmark,Poland,14
+Azerbaijan,Poland,14
+Switzerland,Croatia,14
+Belarus,Italy,14
+Armenia,Austria,14
+Albania,Germany,14
+Belarus,Austria,14
+Israel,Lithuania,14
+Bulgaria,Netherlands,14
+San Marino,Germany,14
+Belgium,Russia,14
+Bosnia and Herzegovina,Croatia,14
+Slovenia,Azerbaijan,14
+Montenegro,Armenia,14
+Slovenia,North Macedonia,14
+Slovenia,Denmark,14
+Czech Republic,Ireland,14
+Finland,Cyprus,14
+Poland,Russia,14
+Slovenia,Cyprus,14
+Lithuania,Georgia,14
+Cyprus,Czech Republic,14
+Lithuania,United Kingdom,14
+Denmark,France,13
+Italy,Czech Republic,13
+Latvia,Azerbaijan,13
+Denmark,Spain,13
+Poland,Moldova,13
+Poland,Lithuania,13
+Estonia,Czech Republic,13
+Belarus,Hungary,13
+Spain,Austria,13
+Spain,Germany,13
+Belarus,Denmark,13
+Austria,Slovenia,13
+Austria,Hungary,13
+Sweden,Serbia,13
+Azerbaijan,San Marino,13
+Ireland,Austria,13
+Italy,Germany,13
+Czech Republic,Spain,13
+France,Iceland,13
+Montenegro,North Macedonia,13
+Denmark,Cyprus,13
+Greece,San Marino,13
+Germany,Serbia,13
+Bosnia and Herzegovina,Australia,13
+Serbia,Lithuania,13
+Bulgaria,Poland,13
+Montenegro,Belgium,13
+Czech Republic,Denmark,13
+Moldova,Lithuania,13
+Moldova,United Kingdom,13
+Czech Republic,Austria,13
+Romania,Austria,13
+Greece,Poland,13
+France,Czech Republic,13
+Belgium,Armenia,13
+Serbia,Switzerland,13
+Greece,Switzerland,13
+Romania,Russia,13
+Georgia,Switzerland,13
+United Kingdom,Ireland,13
+Croatia,Albania,13
+Germany,Czech Republic,13
+Bulgaria,United Kingdom,13
+San Marino,Poland,13
+Russia,Sweden,13
+Macedonia,Sweden,13
+Bulgaria,Azerbaijan,13
+Bulgaria,Australia,13
+Georgia,Latvia,13
+North Macedonia,Sweden,13
+Ukraine,Latvia,13
+United Kingdom,Denmark,13
+Israel,Poland,13
+Switzerland,Finland,13
+Australia,Ireland,12
+Switzerland,United Kingdom,12
+Switzerland,Russia,12
+United Kingdom,North Macedonia,12
+Switzerland,Greece,12
+Estonia,Hungary,12
+Austria,North Macedonia,12
+Cyprus,Austria,12
+Cyprus,Switzerland,12
+Germany,Estonia,12
+United Kingdom,Georgia,12
+North Macedonia,France,12
+North Macedonia,Ukraine,12
+Bulgaria,Malta,12
+Cyprus,Hungary,12
+Moldova,Finland,12
+Moldova,North Macedonia,12
+Austria,Albania,12
+Poland,Czech Republic,12
+Albania,Belgium,12
+Denmark,Greece,12
+Portugal,Serbia,12
+Portugal,Lithuania,12
+Poland,Spain,12
+Poland,Serbia,12
+Poland,San Marino,12
+Spain,United Kingdom,12
+Hungary,Ukraine,12
+Iceland,Croatia,12
+Latvia,Denmark,12
+Slovenia,United Kingdom,12
+Italy,Spain,12
+Switzerland,Czech Republic,12
+Hungary,Moldova,12
+Hungary,Iceland,12
+North Macedonia,Azerbaijan,12
+Iceland,Moldova,12
+Netherlands,Cyprus,12
+Finland,Hungary,12
+Denmark,Italy,12
+Montenegro,Greece,12
+Rest of the World,Israel,12
+France,Serbia,12
+Latvia,Spain,12
+Lithuania,Germany,12
+Slovenia,Albania,12
+Montenegro,Cyprus,12
+Malta,Serbia,12
+Georgia,Czech Republic,12
+Macedonia,Belgium,12
+Macedonia,Estonia,12
+Austria,Lithuania,11
+Estonia,Moldova,11
+Bulgaria,Lithuania,11
+Bulgaria,Hungary,11
+Israel,Armenia,11
+United Kingdom,Russia,11
+Czech Republic,Greece,11
+Poland,Denmark,11
+Iceland,Lithuania,11
+Italy,Switzerland,11
+Azerbaijan,Netherlands,11
+Azerbaijan,North Macedonia,11
+Poland,Latvia,11
+Belarus,Czech Republic,11
+Poland,Germany,11
+Malta,Greece,11
+Georgia,Finland,11
+Germany,Malta,11
+Bosnia and Herzegovina,France,11
+Romania,Czech Republic,11
+Moldova,Malta,11
+Greece,Serbia,11
+Bulgaria,Czech Republic,11
+France,Romania,11
+Cyprus,Netherlands,11
+Malta,Czech Republic,11
+Ukraine,Norway,11
+Germany,Iceland,11
+Georgia,Spain,11
+Ukraine,Denmark,11
+Cyprus,Serbia,11
+Cyprus,Norway,11
+Cyprus,Belgium,11
+Romania,Norway,11
+Greece,Hungary,11
+San Marino,Serbia,11
+Montenegro,France,11
+Lithuania,Spain,11
+Georgia,Australia,11
+Macedonia,France,11
+Slovenia,Hungary,11
+Romania,United Kingdom,11
+Bosnia and Herzegovina,Russia,11
+Norway,North Macedonia,10
+Australia,Russia,10
+Ireland,Azerbaijan,10
+Hungary,North Macedonia,10
+Switzerland,Cyprus,10
+Denmark,North Macedonia,10
+Armenia,North Macedonia,10
+Austria,Moldova,10
+United Kingdom,Romania,10
+Switzerland,Iceland,10
+Iceland,Estonia,10
+Austria,Romania,10
+Australia,Romania,10
+Belarus,Belgium,10
+Spain,Estonia,10
+Iceland,Albania,10
+Portugal,Albania,10
+Belarus,North Macedonia,10
+Czechia,Armenia,10
+San Marino,Czech Republic,10
+San Marino,Malta,10
+Russia,Iceland,10
+Montenegro,Romania,10
+Albania,Moldova,10
+Albania,Malta,10
+Norway,Romania,10
+Netherlands,Lithuania,10
+Italy,Croatia,10
+Italy,North Macedonia,10
+Netherlands,Estonia,10
+Italy,Greece,10
+Belarus,Armenia,10
+Hungary,Malta,10
+Moldova,Netherlands,10
+Czech Republic,Armenia,10
+Spain,Hungary,10
+Czech Republic,Serbia,10
+Rest of the World,Finland,10
+Netherlands,Armenia,10
+Bulgaria,Switzerland,10
+Greece,Czech Republic,10
+Serbia,Armenia,10
+Malta,Hungary,10
+Georgia,Denmark,10
+Georgia,Iceland,10
+Romania,Serbia,10
+Macedonia,Israel,10
+Serbia,Malta,10
+Serbia,Germany,10
+Greece,Netherlands,10
+Montenegro,Slovenia,10
+Lithuania,Denmark,10
+Hungary,Albania,10
+Israel,Croatia,9
+Norway,Azerbaijan,9
+Bulgaria,Finland,9
+San Marino,Albania,9
+Croatia,Cyprus,9
+Russia,Estonia,9
+Armenia,Belgium,9
+Ukraine,Georgia,9
+Malta,Croatia,9
+Macedonia,Moldova,9
+Austria,Armenia,9
+Ukraine,Armenia,9
+Moldova,Austria,9
+Romania,Germany,9
+Bosnia and Herzegovina,Azerbaijan,9
+Macedonia,Czech Republic,9
+Romania,Lithuania,9
+Montenegro,Denmark,9
+Montenegro,Norway,9
+Serbia,Romania,9
+Belarus,Slovenia,9
+Slovenia,Poland,9
+Georgia,Norway,9
+Czech Republic,Finland,9
+Czech Republic,Belgium,9
+Belarus,Israel,9
+Azerbaijan,Slovenia,9
+Denmark,Azerbaijan,9
+Czechia,Slovenia,9
+Iceland,Spain,9
+North Macedonia,Cyprus,9
+Azerbaijan,Czech Republic,9
+Estonia,Azerbaijan,9
+Albania,Norway,9
+Albania,Hungary,8
+North Macedonia,San Marino,8
+Latvia,Belarus,8
+Italy,Austria,8
+Iceland,North Macedonia,8
+Iceland,Malta,8
+Armenia,Australia,8
+Poland,Georgia,8
+Latvia,Czech Republic,8
+Hungary,Poland,8
+Poland,Malta,8
+Netherlands,Hungary,8
+Finland,Greece,8
+North Macedonia,United Kingdom,8
+Estonia,Slovenia,8
+Belarus,Poland,8
+Estonia,Germany,8
+North Macedonia,Russia,8
+Hungary,Lithuania,8
+Latvia,North Macedonia,8
+Hungary,Latvia,8
+Spain,Serbia,8
+Hungary,Switzerland,8
+Poland,North Macedonia,8
+Netherlands,Romania,8
+Germany,Albania,8
+Czech Republic,Croatia,8
+Czech Republic,Cyprus,8
+Malta,Armenia,8
+Bulgaria,Sweden,8
+Portugal,Germany,8
+Czechia,Israel,8
+Belarus,Switzerland,8
+Israel,Germany,8
+Ukraine,Slovenia,8
+North Macedonia,Israel,8
+Austria,Ireland,8
+Ireland,Latvia,8
+Russia,Finland,8
+France,Germany,8
+Macedonia,Russia,8
+San Marino,Iceland,8
+Cyprus,Albania,8
+Russia,Switzerland,8
+Moldova,Germany,8
+Malta,North Macedonia,8
+Georgia,Germany,8
+Moldova,San Marino,8
+Montenegro,Estonia,8
+Montenegro,Australia,8
+Ireland,Estonia,8
+Switzerland,Hungary,8
+Russia,Austria,8
+Cyprus,Romania,8
+Germany,Georgia,8
+Greece,Austria,8
+Germany,Denmark,8
+Montenegro,San Marino,8
+Rest of the World,Armenia,8
+Latvia,Romania,8
+Lithuania,Cyprus,8
+Hungary,Belgium,8
+Hungary,Belarus,8
+Norway,Russia,7
+Belarus,Iceland,7
+Czechia,Australia,7
+Poland,Albania,7
+Albania,Ireland,7
+Australia,North Macedonia,7
+Albania,Romania,7
+Albania,Serbia,7
+Armenia,Poland,7
+United Kingdom,Albania,7
+Armenia,United Kingdom,7
+Ukraine,Greece,7
+United Kingdom,Italy,7
+Israel,Romania,7
+North Macedonia,Norway,7
+Cyprus,Poland,7
+Romania,North Macedonia,7
+Russia,Denmark,7
+Israel,Serbia,7
+Moldova,Belgium,7
+San Marino,Hungary,7
+France,Estonia,7
+San Marino,Austria,7
+France,Denmark,7
+Romania,Denmark,7
+North Macedonia,Moldova,7
+Austria,Belarus,7
+Israel,Denmark,7
+Germany,Romania,7
+Slovenia,Latvia,7
+Latvia,Cyprus,7
+Latvia,Malta,7
+Poland,Ireland,7
+Netherlands,Azerbaijan,7
+Latvia,Greece,7
+Belarus,Albania,7
+Finland,North Macedonia,7
+Finland,Malta,7
+Belgium,Malta,7
+Belgium,Lithuania,7
+Azerbaijan,Belgium,7
+Latvia,Armenia,7
+Ukraine,Austria,7
+Sweden,Croatia,7
+Denmark,Russia,7
+Poland,Croatia,7
+Romania,Albania,7
+Romania,Belgium,7
+Macedonia,Denmark,7
+Croatia,Austria,7
+Rest of the World,Sweden,7
+Georgia,Serbia,7
+Czech Republic,North Macedonia,7
+Germany,North Macedonia,7
+Greece,Estonia,7
+Macedonia,Armenia,7
+France,North Macedonia,7
+Slovenia,Armenia,7
+Bulgaria,Albania,7
+Poland,Romania,7
+Czechia,Norway,7
+Portugal,Israel,7
+Portugal,Romania,7
+San Marino,Romania,7
+Denmark,Albania,7
+Montenegro,Netherlands,7
+Belgium,Georgia,7
+Belgium,Germany,7
+Montenegro,United Kingdom,7
+Lithuania,Armenia,7
+Slovenia,Spain,7
+Belgium,Azerbaijan,7
+Slovenia,Malta,6
+Spain,Lithuania,6
+Hungary,Romania,6
+Hungary,San Marino,6
+Spain,Poland,6
+United Kingdom,Czech Republic,6
+Sweden,Germany,6
+Ireland,Armenia,6
+Switzerland,Poland,6
+Italy,Hungary,6
+Italy,Georgia,6
+Denmark,Israel,6
+Estonia,Romania,6
+Denmark,Malta,6
+Estonia,Greece,6
+Spain,Ireland,6
+United Kingdom,Croatia,6
+Switzerland,Malta,6
+Sweden,Armenia,6
+Australia,Croatia,6
+Albania,Poland,6
+Lithuania,Hungary,6
+Belgium,Denmark,6
+Greece,United Kingdom,6
+Rest of the World,Albania,6
+Serbia,Denmark,6
+Serbia,Greece,6
+Portugal,Greece,6
+Portugal,Cyprus,6
+Denmark,Czech Republic,6
+Portugal,Slovenia,6
+Bosnia and Herzegovina,Czech Republic,6
+Finland,Germany,6
+Romania,Croatia,6
+Czech Republic,Romania,6
+Georgia,Poland,6
+Germany,Hungary,6
+Belgium,Serbia,6
+San Marino,Slovenia,6
+Germany,Azerbaijan,6
+Belgium,Romania,6
+France,Azerbaijan,6
+San Marino,Latvia,6
+Bulgaria,Germany,6
+San Marino,Armenia,6
+San Marino,Denmark,6
+Russia,United Kingdom,6
+Croatia,Estonia,6
+Russia,Slovenia,6
+Moldova,Iceland,6
+Malta,Iceland,6
+Malta,Poland,6
+Croatia,Romania,6
+Georgia,Belarus,6
+San Marino,Georgia,6
+Czech Republic,Albania,6
+Israel,Cyprus,6
+Switzerland,Ireland,6
+Iceland,Hungary,6
+Ireland,Serbia,6
+Russia,Bulgaria,6
+North Macedonia,Iceland,6
+Armenia,Serbia,6
+United Kingdom,Malta,6
+Armenia,Germany,5
+Australia,Poland,5
+Finland,Azerbaijan,5
+Hungary,United Kingdom,5
+Iceland,Azerbaijan,5
+Latvia,Poland,5
+Russia,Georgia,5
+Russia,Netherlands,5
+Russia,Poland,5
+Russia,San Marino,5
+Croatia,Denmark,5
+Poland,Azerbaijan,5
+North Macedonia,Czech Republic,5
+Hungary,Spain,5
+Belarus,Latvia,5
+Finland,Poland,5
+Spain,Greece,5
+Hungary,Croatia,5
+Poland,Armenia,5
+Romania,Iceland,5
+Cyprus,Estonia,5
+Russia,Lithuania,5
+Ireland,Croatia,5
+Israel,Latvia,5
+Austria,Azerbaijan,5
+Ukraine,Bulgaria,5
+Australia,Azerbaijan,5
+Ukraine,Malta,5
+Austria,Denmark,5
+Ireland,North Macedonia,5
+Rest of the World,Ukraine,5
+Macedonia,Finland,5
+Greece,Georgia,5
+Croatia,Belarus,5
+Croatia,Belgium,5
+Bosnia and Herzegovina,Bulgaria,5
+Bosnia and Herzegovina,Austria,5
+Malta,Belgium,5
+Malta,Estonia,5
+Czech Republic,Lithuania,5
+Czechia,Italy,5
+Belgium,Albania,5
+Czechia,Moldova,5
+France,Cyprus,5
+Latvia,Slovenia,5
+Montenegro,Poland,5
+Portugal,North Macedonia,5
+Switzerland,Armenia,5
+Iceland,Romania,5
+Denmark,San Marino,5
+Italy,Ireland,5
+Azerbaijan,Lithuania,5
+Azerbaijan,Germany,5
+Azerbaijan,Romania,5
+Portugal,Malta,4
+Russia,Latvia,4
+Lithuania,Ireland,4
+Greece,Slovenia,4
+Lithuania,Croatia,4
+Slovenia,Israel,4
+Netherlands,Ireland,4
+Netherlands,North Macedonia,4
+Belgium,Ireland,4
+Norway,Armenia,4
+Switzerland,Moldova,4
+Switzerland,Romania,4
+Albania,Lithuania,4
+Estonia,Serbia,4
+Estonia,Poland,4
+Estonia,Israel,4
+United Kingdom,Greece,4
+Belarus,France,4
+Moldova,Poland,4
+Poland,Belarus,4
+Czechia,Croatia,4
+Montenegro,Lithuania,4
+Russia,North Macedonia,4
+Moldova,Denmark,4
+Russia,Germany,4
+Finland,Croatia,4
+France,San Marino,4
+France,Malta,4
+Croatia,Armenia,4
+Georgia,Slovenia,4
+Lithuania,Slovenia,4
+Slovenia,Germany,4
+Macedonia,Romania,4
+Croatia,Poland,4
+San Marino,Ireland,4
+Macedonia,Slovenia,4
+Malta,Germany,4
+Georgia,Albania,4
+Moldova,Belarus,4
+Lithuania,Romania,4
+Sweden,Hungary,4
+Norway,Estonia,4
+Azerbaijan,Estonia,4
+Denmark,Romania,4
+Iceland,Serbia,4
+Iceland,Ireland,4
+Latvia,Croatia,4
+Rest of the World,Norway,4
+Sweden,Ireland,4
+Austria,Greece,4
+Iceland,Greece,4
+Denmark,Ireland,4
+Israel,Slovenia,4
+Norway,Hungary,4
+Israel,Hungary,4
+United Kingdom,Serbia,4
+Ukraine,Cyprus,4
+Ukraine,Romania,3
+United Kingdom,San Marino,3
+United Kingdom,Armenia,3
+Estonia,Armenia,3
+Sweden,Romania,3
+Austria,Cyprus,3
+Israel,Belarus,3
+Austria,Spain,3
+Switzerland,Denmark,3
+Norway,Serbia,3
+Norway,Latvia,3
+Denmark,Hungary,3
+Estonia,Belarus,3
+Italy,San Marino,3
+San Marino,Croatia,3
+Croatia,Malta,3
+Bulgaria,Norway,3
+Macedonia,Latvia,3
+Croatia,Germany,3
+Czechia,Spain,3
+Portugal,Croatia,3
+Portugal,Denmark,3
+Romania,Greece,3
+Georgia,Croatia,3
+Croatia,Ireland,3
+Croatia,Greece,3
+Serbia,United Kingdom,3
+Greece,Belarus,3
+Germany,Slovenia,3
+Macedonia,Germany,3
+Macedonia,Hungary,3
+Lithuania,Malta,3
+Macedonia,United Kingdom,3
+Czech Republic,Belarus,3
+Czech Republic,Germany,3
+Netherlands,Serbia,3
+Switzerland,Latvia,3
+Russia,Albania,3
+North Macedonia,Estonia,3
+Hungary,Ireland,3
+North Macedonia,Belgium,3
+Iceland,Cyprus,3
+Belarus,Greece,3
+United Kingdom,Latvia,3
+United Kingdom,Germany,3
+Armenia,Hungary,3
+Armenia,Iceland,3
+Estonia,Spain,3
+Hungary,Slovenia,3
+Latvia,Germany,3
+Estonia,Malta,3
+Cyprus,Germany,3
+Moldova,Hungary,3
+Romania,Slovenia,3
+Finland,Romania,3
+Hungary,France,3
+Bulgaria,Georgia,3
+Russia,Serbia,3
+Russia,Belgium,3
+Belgium,Greece,3
+Netherlands,Croatia,3
+Finland,Spain,3
+Portugal,Ireland,3
+Rest of the World,Croatia,3
+Hungary,Armenia,3
+Ireland,Albania,2
+France,Slovenia,2
+Albania,Austria,2
+Albania,Slovenia,2
+Armenia,Romania,2
+North Macedonia,Slovenia,2
+Poland,Greece,2
+Latvia,Hungary,2
+Armenia,Lithuania,2
+Montenegro,Iceland,2
+Slovenia,Romania,2
+Latvia,Georgia,2
+North Macedonia,Finland,2
+Latvia,Serbia,2
+Macedonia,Netherlands,2
+Ireland,Denmark,2
+Sweden,North Macedonia,2
+Austria,Estonia,2
+North Macedonia,Poland,2
+Switzerland,Azerbaijan,2
+Ireland,Hungary,2
+Croatia,San Marino,2
+Macedonia,Poland,2
+Croatia,United Kingdom,2
+Bulgaria,Belarus,2
+Bulgaria,Estonia,2
+Belarus,Romania,2
+Germany,Armenia,2
+Bosnia and Herzegovina,Armenia,2
+Croatia,Azerbaijan,2
+Georgia,North Macedonia,2
+Malta,Denmark,2
+Malta,Austria,2
+Rest of the World,Spain,2
+Georgia,Hungary,2
+Malta,San Marino,2
+Czechia,Estonia,2
+Portugal,Hungary,2
+Malta,Belarus,2
+Greece,Iceland,2
+Germany,Latvia,2
+Greece,Germany,2
+Macedonia,Norway,2
+France,Hungary,2
+Finland,Ireland,2
+Finland,Latvia,2
+Russia,Czech Republic,2
+Australia,Armenia,1
+United Kingdom,Slovenia,1
+Ukraine,Spain,1
+France,Ireland,1
+Azerbaijan,Georgia,1
+Iceland,San Marino,1
+Azerbaijan,Croatia,1
+Spain,Slovenia,1
+Norway,Ireland,1
+Israel,Iceland,1
+Norway,Croatia,1
+North Macedonia,Lithuania,1
+Albania,Czech Republic,1
+Georgia,Malta,1
+Czech Republic,Latvia,1
+Bulgaria,Croatia,1
+Bosnia and Herzegovina,Hungary,1
+Serbia,San Marino,1
+Belarus,San Marino,1
+Bulgaria,Ireland,1
+San Marino,North Macedonia,1
+Czechia,Germany,1
+Denmark,Armenia,1
+Portugal,Armenia,1
+Malta,Moldova,1
+Moldova,Albania,1
+Moldova,Croatia,1
+Serbia,Albania,1
+Rest of the World,France,1
+Macedonia,Azerbaijan,1
+Lithuania,Serbia,1
+Lithuania,Belarus,1
+Greece,North Macedonia,1
+Netherlands,Albania,1
+Belgium,Hungary,1
+Montenegro,Austria,1
+Moldova,Latvia,1
+Russia,Spain,1
+Russia,Hungary,1
+Romania,Poland,1
+Romania,Ireland,1
+Cyprus,Croatia,1
+Montenegro,Israel,1
+Hungary,Germany,1
+Netherlands,Slovenia,1
+Montenegro,Czech Republic,1
+Finland,Armenia,1
+United Kingdom,Belarus,1
+Armenia,Belarus,1
+United Kingdom,Hungary,1
+Australia,Slovenia,1
